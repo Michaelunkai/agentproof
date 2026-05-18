@@ -10,17 +10,21 @@ AgentProof turns messy AI-assisted coding sessions into client-ready proof packs
 
 ## Live Demo
 
-The production Netlify URL is added after the verified production deploy.
+Production: **https://agentproof.netlify.app**
+
+Netlify deploy logs: https://app.netlify.com/projects/agentproof/deploys/6a0b57626bf6a1d1f451126e
 
 ## Preview
 
-Desktop preview captured from the verified local production build:
+Desktop preview captured from the verified production deployment:
 
-![AgentProof desktop preview](docs/assets/local-desktop-preview.png)
+![AgentProof deployed desktop preview](docs/assets/deployed-desktop-preview.png)
 
-Mobile preview captured from the same build:
+Mobile preview captured from the same deployment:
 
-![AgentProof mobile preview](docs/assets/local-mobile-preview.png)
+![AgentProof deployed mobile preview](docs/assets/deployed-mobile-preview.png)
+
+Local production-build previews are also saved in `docs/assets/local-desktop-preview.png` and `docs/assets/local-mobile-preview.png`.
 
 ## Why This Exists
 
